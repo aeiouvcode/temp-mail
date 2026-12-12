@@ -8,3 +8,5 @@ html,body{background:var(--bg);color:var(--text);font-family:ui-monospace,SFMono
 @media(max-width:850px){.workspace{background-size:auto,100% 28px}.rail{padding:14px}.account-card{min-width:230px}.address-card{background:#fffaf0d9}.mail-layout{background:#fffaf0d9}.reader{background:#fffaf0}}
 @media(max-width:520px){.topbar{height:58px}.shell{min-height:calc(100vh - 58px)}.rail-head{align-items:center}.rail{padding:12px 14px}.account-list{margin-top:10px}.empty-state{min-height:calc(100vh - 190px);padding:38px 20px}.empty-state h2{font-size:38px}.address-line{align-items:flex-start;flex-direction:column}.address-line h2{font-size:24px}.address-tools{display:grid;grid-template-columns:repeat(3,1fr)}.address-tools button{min-height:44px}.toolbar{padding:0 16px}.message-item{padding:18px 16px}.reader{inset:58px 0 0}}
 
+
+.persistence-notice{margin:12px 20px 0;padding:10px 12px;border:1px solid var(--line);color:var(--muted);font-size:12px}.vault-state{min-height:44px;padding:10px 12px}
