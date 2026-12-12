@@ -26,11 +26,10 @@
   <section class="workspace">
     <div id="emptyState" class="empty-state">
       <div class="orb"><span>✦</span></div><p class="eyebrow">Nothing listening yet</p><h2>Make an address.<br>Leave no trail here.</h2><p>Create a disposable inbox for sign-ups, testing, or one-time codes. No account needed.</p><button class="primary hero-create" id="heroCreate">Create first inbox</button>
-      <div class="trust-row"><span>◈ No signup</span><span>◈ Local encrypted vault</span><span>◈ Auto-expiring view</span></div>
+      <div class="trust-row"><span>◈ No signup</span><span>◈ Device storage</span><span>◈ Auto-expiring view</span></div>
     </div>
     <div id="inboxView" hidden>
-      <p id="persistenceNotice" class="persistence-notice" role="status">Your inbox is saved on this device until this tab closes. Enable the encrypted vault to keep it after the tab closes.</p>
-      <button id="exportInboxBtn" class="tool-btn" type="button">Export inbox</button>
+      <div class="persistence-row"><p id="persistenceNotice" class="persistence-notice" role="status">Saved on this device after this tab closes. Not encrypted.</p><button id="exportInboxBtn" class="tool-btn" type="button">Export inbox</button></div>
       <div class="address-card">
         <div><p class="eyebrow">Receiving at</p><div class="address-line"><h2 id="addressText"></h2><button id="copyBtn" class="copy-btn">Copy</button></div><p class="expiry"><span class="pulse"></span><span id="expiryText"></span></p></div>
         <div class="address-tools"><button id="qrBtn" class="tool-btn">QR</button><button id="refreshBtn" class="tool-btn">Refresh</button><button id="deleteBtn" class="tool-btn danger">Burn</button></div>
